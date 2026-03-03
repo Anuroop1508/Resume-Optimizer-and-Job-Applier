@@ -1,0 +1,66 @@
+{
+  "title": "Software Engineer (New Grads)",
+  "company": "Giga",
+  "location": "San Francisco, CA (In-office) & New York City, NY (In-office)",
+  "salary": "$160,000 - $250,000 (Base Salary + Equity)",
+  "experience_required": "New Grad (0-2 years)",
+  "employment_type": "Full-time",
+  "key_skills": [
+    "Python",
+    "Backend Systems",
+    "Data Pipelines",
+    "APIs",
+    "System Architecture",
+    "AI/ML Infrastructure",
+    "Database Management",
+    "Cloud Platforms",
+    "Version Control (Git)",
+    "Software Testing"
+  ],
+  "responsibilities": [
+    "Build backend systems for AI agents including data pipelines and integrations",
+    "Ship features across the stack (Atlas, Activity Stream, dynamic knowledge, agent memory)",
+    "Work with senior engineers on production systems",
+    "Own smaller projects end-to-end",
+    "Contribute to real problems from day one",
+    "Ramp up quickly and take ownership of work"
+  ],
+  "ats_keywords": [
+    "Software Engineer",
+    "New Grad",
+    "Backend Systems",
+    "AI Agents",
+    "Data Pipelines",
+    "Python",
+    "APIs",
+    "System Architecture",
+    "Machine Learning",
+    "Cloud Computing",
+    "Database",
+    "Full-stack",
+    "Production Systems",
+    "Software Development",
+    "Programming",
+    "Computer Science",
+    "Algorithm",
+    "Data Structures",
+    "Version Control",
+    "Agile Development"
+  ],
+  "nice_to_have": [
+    "Experience with AI/ML frameworks",
+    "Knowledge of voice AI technologies",
+    "Understanding of enterprise integrations",
+    "Experience with distributed systems",
+    "Knowledge of customer service platforms"
+  ],
+  "culture_notes": [
+    "Engineers have autonomy and make true impact",
+    "Fast-paced startup environment with brilliant founders",
+    "Work affects millions of people daily",
+    "High ownership environment with quick ramp-up expectations",
+    "Clear path to becoming a generational company"
+  ],
+  "apply_url": "https://jobs.ashbyhq.com/GigaML/cb74c445-322b-47fc-804c-b0565e18ca3a/application",
+  "raw_summary": "Giga is seeking new grad engineers to build backend systems powering AI agents for enterprise customer experience. You'll work on data pipelines, integrations, and agent infrastructure while contributing to production systems from day one at this well-funded AI startup."
+}

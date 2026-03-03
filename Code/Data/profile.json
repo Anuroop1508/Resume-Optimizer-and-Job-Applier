@@ -1,0 +1,38 @@
+{
+  "name": {
+    "first": "Anuroop",
+    "last": "Chinthireddy",
+    "preferred": "Anuroop"
+  },
+  "email": "chinthireddyanuroop@gmail.com",
+  "phone": "+15136108077",
+  "location": {
+    "address_full": "Irving, TX, 75063, USA",
+    "city": "Irving",
+    "state": "TX",
+    "country": "US",
+    "postcode": "75063"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/anuroopchinthireddy",
+    "github": "https://github.com/anuroopchinthireddy",
+    "portfolio": "https://github.com/anuroopchinthireddy"
+  },
+  "work_auth": {
+    "authorised_in_us": "Yes",
+    "needs_sponsorship": "No",
+    "relocation": "Open to relocate anywhere in the US"
+  },
+  "experience_summary": {
+    "total_years": "1",
+    "current_title": "Software Engineer",
+    "current_company": "Verizon",
+    "key_skills": "Python, Java, AWS, React, SQL"
+  },
+  "education": {
+    "degree": "Masters",
+    "field": "Computer Science",
+    "school": "University of Cincinnati",
+    "graduation_year": "2025"
+  }
+}

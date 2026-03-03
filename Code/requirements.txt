@@ -1,0 +1,10 @@
+# Resume Agent Pipeline — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+anthropic>=0.40.0       # Anthropic Claude API client (with vision + web search)
+pdfplumber>=0.11.0       # PDF text extraction from base_resume.pdf
+python-docx>=1.1.0       # .docx resume & cover letter generation
+playwright>=1.40.0       # Browser automation for job application submission
+
+# After installing, also run:
+#   python -m playwright install chromium
